@@ -16,7 +16,7 @@
           sha256 = "pA1VOkzbHQjmcI2skzB/OP5pXn8CFUz5Ok/GLC6KKXQ=";
         };
       }
-      {
+      /*{
         name = "zsh-autocomplete";
         src = pkgs.fetchFromGitHub {
           owner = "marlonrichert";
@@ -24,7 +24,7 @@
           rev = "23.07.13";
           sha256 = "0NW0TI//qFpUA2Hdx6NaYdQIIUpRSd0Y4NhwBbdssCs=";
         };
-      }
+      }*/
     ];
 
     shellAliases = {

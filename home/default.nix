@@ -3,7 +3,6 @@
   nixpkgs.config.allowUnfree = true;
 
   imports = [
-    ./nvim
 
     ./bash
     ./btop
@@ -51,6 +50,9 @@ keyboard = null; # using custom layout
       dconf
       zip
       unzip
+      docker-compose
+      tree-sitter
+      clang-tools
 
       wofi
       sway-contrib.grimshot
@@ -58,9 +60,12 @@ keyboard = null; # using custom layout
       scom
       python3
       networkmanagerapplet
+      nodejs
 
       vlc
       vscode
+      neovim
+      obsidian
     ];
   };
 
